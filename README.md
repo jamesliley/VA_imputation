@@ -1,20 +1,19 @@
 # VA_imputation
-Development of a proposal to calibrate marginal answer probabilities in verbal autopsies by optimising accuracy of imputation.
+Development of a proposal to calibrate estimated posterior cause of death probabilities in verbal autopsies by optimising various estimated objective functions. 
 
 # Overview
 
 This is a repository containing code used in experimentation to evaluate our proposed method. 
 
-We intend for the functions in this repository to be developed into an R package, and the pipeline to eventually accompany a paper on the method. This software is not yet ready for use. 
+Currently this code is intended to evaluate statistical properties of methods in a controlled environment. In subsequent work we intend for the functions in this repository to be developed into an R package. This software should not be considered for use in realistic circumstances at this stage. 
 
 # Contents
 
-Currently this repository contains several files and figures:
+Currently this repository contains several folders.
 
-- ```imputation_test.R```: a pipeline to run simulations
-- ```imputation_analysis.R```: code to summarise and analyse simulation results. 
-- ```Package_temp```: contains code building towards an R package for this task.
-- ```Working```: contains other working files not intended to be part of the package
-- ```Figures```: contains figures outputted from the simulation. 
+- ```R```: contains ```simulations.R```, a suite of functions; pipelines for single simulation runs of three separate simulation tasks, and a script which collects and analyses simulation results.
+- ```RData```: contains an R object, derived from the ```openVA``` package, which is used for setting up simulations.
+- ```images```: empty, to contain simulation outputs. 
+- ```results```: contains plots outputted from the simulation. 
 
 Raw simulation results are not kept in the repository due to large size. 
